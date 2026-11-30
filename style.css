@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nama Perusahaan | Company Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #ffffff;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            color: #2563eb;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 8%;
+            background: linear-gradient(135deg, #dbeafe, #eff6ff);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #1e3a8a;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 650px;
+            margin: auto;
+            color: #555;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* SECTION */
+        section {
+            padding: 70px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: #1e3a8a;
+        }
+
+        .section-title p {
+            color: #666;
+        }
+
+        /* ABOUT */
+        .about {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .about-box {
+            flex: 1;
+            background-color: #2563eb;
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        /* SERVICES */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h3 {
+            margin: 15px 0;
+            color: #1e3a8a;
+        }
+
+        .icon {
+            font-size: 40px;
+        }
+
+        /* CONTACT */
+        .contact {
+            background-color: #eff6ff;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 8px 0;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .services {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">NAMA PERUSAHAAN</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#services">Layanan</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div>
+            <h1>Selamat Datang di Nama Perusahaan</h1>
+
+            <p>
+                Kami hadir memberikan solusi terbaik dan inovatif
+                untuk membantu kebutuhan pelanggan dan mengembangkan
+                bisnis secara berkelanjutan.
+            </p>
+
+            <a href="#about" class="btn">Pelajari Lebih Lanjut</a>
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-title">
+            <h2>Tentang Kami</h2>
+            <p>Mengenal lebih dekat perusahaan kami</p>
+        </div>
+
+        <div class="about">
+
+            <div class="about-text">
+                <h3>Siapa Kami?</h3>
+
+                <p>
+                    Nama Perusahaan merupakan perusahaan yang bergerak
+                    di bidang teknologi dan layanan profesional.
+                    Kami berkomitmen memberikan pelayanan yang berkualitas,
+                    inovatif, dan sesuai dengan kebutuhan pelanggan.
+                </p>
+
+                <p>
+                    Dengan didukung oleh tim yang profesional,
+                    kami terus berkembang untuk memberikan solusi
+                    terbaik bagi setiap pelanggan.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <h3>Visi Kami</h3>
+
+                <p>
+                    Menjadi perusahaan terpercaya dan inovatif
+                    yang memberikan manfaat bagi masyarakat.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SERVICES -->
+    <section id="services">
+
+        <div class="section-title">
+            <h2>Layanan Kami</h2>
+            <p>Solusi yang kami tawarkan</p>
+        </div>
+
+        <div class="services">
+
+            <div class="service-card">
+                <div class="icon">💻</div>
+                <h3>Teknologi</h3>
+                <p>
+                    Menyediakan solusi teknologi yang modern
+                    dan sesuai kebutuhan pelanggan.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">📊</div>
+                <h3>Konsultasi</h3>
+                <p>
+                    Membantu pelanggan menemukan solusi
+                    terbaik untuk kebutuhan bisnis.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🤝</div>
+                <h3>Pelayanan</h3>
+                <p>
+                    Memberikan pelayanan profesional
+                    dengan mengutamakan kepuasan pelanggan.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+            <h2>Hubungi Kami</h2>
+            <p>Jangan ragu untuk menghubungi kami</p>
+        </div>
+
+        <p>📍 Yogyakarta, Indonesia</p>
+        <p>📧 email@namaperusahaan.com</p>
+        <p>📞 +62 812-3456-7890</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 Nama Perusahaan. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
